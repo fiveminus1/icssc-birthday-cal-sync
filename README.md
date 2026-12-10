@@ -9,14 +9,18 @@ Scripts to sync birthdays from ICSSC's roster to the Internal Calendar.
 5. Specify the roster's Google Sheets ID: `docs.google.com/spreadsheets/d/{ID}/...`
 6. Specify the Internal Calendar (or a private testing one)'s ID: `Settings and sharing > Scroll down... > Integrate calendar > Calendar ID`
 
-### sync_birthdays.py
-Fetches all birthdays from the "All Members" tab of the roster and adds them to the calendar. 
-
-* To preview changes, run `sync_birthdays.py --test` 
-* To run the script, run `sync_birthdays.py`
+--- 
 
 ### remove_birthdays.py
 Deletes all birthday calendar events; to be ran once the roster is finalized every year, before `sync_birthdays.py`.
 
 * To preview changes, run `remove_birthdays.py --test` 
 * To run the script, run `remove_birthdays.py`
+  
+---
+
+### sync_birthdays.py
+Fetches all birthdays from the "All Members" tab of the roster and adds them to the calendar. 
+
+* To preview changes, run `sync_birthdays.py --test` 
+* To run the script, run `sync_birthdays.py`
